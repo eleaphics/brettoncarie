@@ -4,8 +4,6 @@ Website e-commerce streetwear lokal Indonesia — koleksi tees, hoodies, jackets
 
 **Website:** [brettoncarie.com](https://brettoncarie.com)
 
-![Poster BRETTON carie](https://gdxzqvtbsqswpkyiqzfx.supabase.co/storage/v1/object/public/assets/poster.webp)
-
 ## Fitur website
 
 - **Katalog koleksi** — halaman Shop dengan kategori dan filter produk, termasuk koleksi terbaru dan produk unggulan di beranda.
